@@ -1,0 +1,130 @@
+@use '../utils/utils';
+
+.header {
+        @include utils.flex-center;
+        flex-direction: row;
+        padding: 10px;
+        border-bottom: 1px solid utils.$primary-color;
+        justify-content: space-between;
+        position:sticky;
+        z-index: 10;
+        background-color: utils.$main-background-color;
+        top:0;
+
+        &_title{
+            font-weight:600;
+            font-size: 25px;
+            color: azure;
+            font-family: utils.$title-font;
+        }
+
+        &_menu_items{
+            gap: 1rem;
+            @include utils.flex-center;
+        }
+
+        &_navbar{
+            font-family: sans-serif;
+            color: utils.$primary-color;
+            text-decoration: none;
+            display: inline-block;
+            transition: transform 0.5s ease;
+            // gap: 1rem;
+        }
+
+        &_navbar--active{
+            font-family: sans-serif;
+            color: utils.$secondary-color;
+            text-decoration: none;
+            pointer-events: none;
+            display: inline-block;
+            font-weight: bold;
+        }
+
+        @media (hover:hover) {
+            
+            &_navbar:hover{
+                color: utils.$secondary-color;
+                transform: scale(1.2);
+            }
+        }
+
+        &_menu-toggle {
+            display:none;
+            opacity: 0;
+        }
+
+        &_menu-icon {
+            display:none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+        }
+
+        &_menu-icon span {
+            width: 28px;
+            height: 3px;
+            background: white;
+            border-radius: 2px;
+            border-radius: 3px;
+  
+            z-index: 1;
+            transform-origin: 4px 0px;
+            transition: transform 0.5s cubic-bezier(0.77,0.2,0.05,1.0),
+                        background 0.5s cubic-bezier(0.77,0.2,0.05,1.0),
+                        opacity 0.55s ease;
+        }
+
+        @media (max-width: 768px) {
+            &_menu-icon {
+                display: flex;
+            }
+
+            &_menu_items {
+                display: none;
+                width: 100%;
+            }
+
+            &_menu-toggle:checked + &_menu-icon span:first-child {
+                opacity: 1;
+                transform: rotate(45deg) translate(0, 1px);
+            }
+
+            &_menu-toggle:checked + &_menu-icon span:nth-child(2) {
+                opacity: 0;
+                // transform: rotate(0deg) scale(0.2, 0.2);
+            }
+
+             &_menu-toggle:checked + &_menu-icon span:nth-child(3) {
+                transform: rotate(-45deg) translate(0, -2px);
+            }
+
+            &_menu-toggle:checked + &_menu-icon span{
+                background: utils.$secondary-background-color;
+            }
+
+            &_menu-toggle:checked ~ &_menu_items {
+                display: flex;
+                flex-direction: column;
+                background: #ededed;
+                position: absolute;
+                max-width: 400px;
+                width: 100vw;
+                max-height: 100vh;
+                margin: -100px 0 0 -50px;
+                padding: 50px;
+                padding-top: 125px;
+                box-sizing: border-box;
+                overflow-y: auto;
+                list-style-type: none;
+                transform-origin: 0% 0%;
+                transform: translateX(100%);
+                transition: transform 1.5s cubic-bezier(0.77,0.2,0.05,1.0);
+            }
+
+            &_menu-toggle:checked ~ &_menu_items a{
+                gap: 0;
+                color: utils.$secondary-background-color;
+            }
+        }
+}

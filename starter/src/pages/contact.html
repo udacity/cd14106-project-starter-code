@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="../../dist/main.css">
+
+  <meta charset="utf-8">
+  <meta name="description" content="projects">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body id="body" class="body">
+    <header class="header">
+        <div class="header_title">Portfolio</div>
+
+        <input type="checkbox" id="menuToggle" class="header_menu-toggle">
+        <label for="menuToggle" class="header_menu-icon" aria-label="Toggle nav">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <nav class="header_menu_items">
+            <a class='header_navbar' href="../index.html">Home</a>
+            <a class='header_navbar' href="./projects.html">Projects</a>
+            <a class='header_navbar' href="#">Skills</a>
+            <a class='header_navbar' href="#">Resume</a>
+            <a class='header_navbar--active' href="#">Contact</a>
+        </nav>
+    </header>
+
+    <main class="contact">
+        <section class="contact_top">
+            <h1 class="contact_h1">
+                Contact Us
+            </h1>
+        </section>
+
+        <div class="contact_reply">
+            <p>
+                We aim to reply to all enquiries withing 24h
+            </p>
+        </div>
+        <div class="contact_cust-service">
+            <img class="contact_image" src="../img/project_icons/Customer support in action.jpg" alt="Support Team Image">
+        </div>
+        <div class="contact_message-section">
+            <form class="contact_form" action="#">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" class="input-field" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" class="input-field" required>
+
+                <textarea placeholder="Message" required></textarea> 
+                
+                <button type="submit" class="contact_button">Submit</button>
+            </form>
+        </div>
+    </main>
+
+    <footer class="footer">
+        all rights reserved
+    </footer>
+</body>
+</html>

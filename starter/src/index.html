@@ -12,16 +12,80 @@
     rel="stylesheet">
 </head>
 
-<body id="body">
+<body id="body" class="body">
   <header class="header">
+    <div class="header_title">Portfolio</div>
+    <input type="checkbox" id="menuToggle" class="header_menu-toggle">
+    <label for="menuToggle" class="header_menu-icon" aria-label="Toggle nav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+    
+    <nav class="header_menu_items">
+      <a class='header_navbar--active' href="#">Home</a>
+      <a class='header_navbar' href="pages/projects.html">Projects</a>
+      <a class='header_navbar' href="#">Skills</a>
+      <a class='header_navbar' href="#">Resume</a>
+      <a class='header_navbar' href="pages/contact.html">Contact</a>
+    </nav>
   </header>
   <main id="main">
     <section id="bio" class="bio">
+      <img src="./img/AI_profile.png" class="bio_image" alt="Max profile picture">
+      <h1 class="bio_heading1">
+        Max Powel Web Development Portfolio
+      </h1>
+      <p class="bio_paragraph">
+        Hi i'm Max a technology enthusiast with over 10 years of 
+        experience working in web development. I enjoy solving complex problems, building scalable systems, 
+        and learning new technologies. In my free time, I like cycling, traveling, and exploring new coffee spots around the city.
+      </p>
     </section>
     <section id="latest-projects" class="latest-projects">
+      <h2>Latest Projects</h2>
+      <section class="projects">
+        <article class="project-card">
+          <div class="project-card__inner">
+              <div class="project-card__front">
+                <img class="project-card__image" src="./img/project_icons/delivery-logistics.png" alt="Logistics project">
+                <h3 class="project-card__title">Real Time Logisitcs</h3>
+              </div>
+              <div class="project-card__back">
+                <p class="project-card__text">Real-time logistics platform consolidating telematics, shipments, and warehouse data into cloud dashboards with live ETA, route optimisation, and exception alerts for UK carrier operations. </p>
+                <a class="project-card__more" href="pages/projects.html#logistics-target">more</a>
+              </div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-card__inner">
+            <div class="project-card__front">
+              <img class="project-card__image" src="./img/project_icons/manufacturing.png" alt="Manufacturing analytics project">
+              <h3 class="project-card__title">Manufacturing Analytics</h3>  
+            </div>
+            <div class="project-card__back">
+              <p class="project-card__text">Manufacturing analytics platform that integrates real-time machine, production, and quality data to monitor OEE, detect bottlenecks, and reduce downtime through actionable, plant-level insights.</p>
+              <a class="project-card__more" href="pages/projects.html#manufacturing-target">more</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card"> 
+          <div class="project-card__inner">
+            <div class="project-card__front">
+              <img class="project-card__image" src="./img/project_icons/music.png" alt="Music industry warehouse project">
+              <h3 class="project-card__title">Warehouse Build</h3>
+            </div>
+            <div class="project-card__back">  
+              <p class="project-card__text">Centralised music industry data warehouse that consolidates streaming, sales, social, and marketing data, enabling unified audience insights, royalty reporting, and performance analytics across artists, labels, and campaigns.</p>
+              <a class="project-card__more" href="pages/projects.html#music-target">more</a>
+            </div>
+          </div>
+        </article>
+      </section>
     </section>
   </main>
   <footer class="footer">
+    all rights reserved
   </footer>
 </body>
 

@@ -1,0 +1,22 @@
+// _mixins.scss
+
+@mixin flex-center {
+        display: flex;
+        justify-content: center;
+        // align-items: center;
+}
+
+@mixin hover_navigation($scale) {
+        @media (hover:hover) {
+                transform: scale($scale);
+        }
+
+}
+
+@mixin hover_project_card {
+        
+}
+
+@mixin grid-template {
+        display:grid;
+}

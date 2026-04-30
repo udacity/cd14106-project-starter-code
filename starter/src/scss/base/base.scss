@@ -1,0 +1,8 @@
+@use './resets';
+@use '../utils/utils';
+
+.body{
+    background-color: utils.$main-background-color;
+    margin:0;
+}
+

@@ -1,0 +1,11 @@
+// _footer.scss
+@use '../utils/utils';
+
+.footer{
+    padding:10px 10px;
+    text-align: center;
+    align-items: center;
+    font-size: 10px;
+    color: utils.$primary-color;
+    font-family: utils.$font-family;
+}
